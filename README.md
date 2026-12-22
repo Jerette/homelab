@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Homelab
 
 A self-hosted lab for practicing cloud computing, identity management, and
@@ -58,3 +59,8 @@ the same regardless of which physical network the host is plugged into.
 ## Lessons learned
 
 Workaround for campus/dorm wifi 
+=======
+# homelab
+
+WE DO THINGS
+>>>>>>> 9572bc5c3020ea01ba57df1e7191afcf24461391

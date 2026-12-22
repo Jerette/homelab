@@ -1,0 +1,60 @@
+# Homelab
+
+A self-hosted lab for practicing cloud computing, identity management, and
+systems administration. It runs on a Proxmox hypervisor, so everything lives
+in virtual machines on a private network that works from any location.
+
+## Goals
+
+Based on guidance from a professor, the focus areas are:
+
+- LDAP
+- Samba and network file sharing
+- Microsoft Active Directory
+- WSL (Windows Subsystem for Linux)
+- Microsoft Azure
+- Amazon Web Services (AWS)
+
+## Hardware
+
+| Machine | Specs | Role |
+|---|---|---|
+| Tower | Xeon W3565, 24 GB DDR3, RX 580 8GB | Main Proxmox server, AI models |
+| HP laptop | i7, 16 GB DDR4 | Secondary server (screen broken) |
+| Gaming laptop | Core Ultra 9, 16 GB DDR5, RTX 4070 | Admin workstation |
+| 2x Dell workstations | i5, 16 GB DDR4 | Linux clients and test machines |
+
+## Status
+
+**Working**
+- [x] Proxmox VE on the tower
+- [x] Two self-hosted LLMs with Open WebUI
+
+**In progress**
+- [ ] Active Directory domain controller (Windows Server)
+- [ ] LDAP (OpenLDAP, compared against AD)
+- [ ] Samba file server with AD-controlled shares
+- [ ] WSL
+- [ ] Azure (Entra ID hybrid identity)
+- [ ] AWS (IAM, EC2, S3)
+
+**Planned**
+- [ ] Jellyfin (media server)
+- [ ] Immich (photo backup)
+- [ ] Navidrome (music streaming)
+
+## Architecture
+
+A private NAT network (`vmbr1`) inside Proxmox holds all lab VMs, so they work
+the same regardless of which physical network the host is plugged into.
+
+(Add a diagram to `diagrams/` and link it here.)
+
+## Documentation
+
+- [Roadmap](docs/00-roadmap.md)
+- [Proxmox setup](docs/01-proxmox-setup.md)
+
+## Lessons learned
+
+Workaround for campus/dorm wifi 

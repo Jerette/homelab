@@ -1,0 +1,5 @@
+# <file system> <mount point> <type> <options> <dump> <pass>
+/dev/pve/root / ext4 errors=remount-ro 0 1
+/dev/pve/swap none swap sw 0 0
+proc /proc proc defaults 0 0
+UUID=e65854d1-e563-4630-97ad-0537df053815 /mnt/hdd500 ext4 defaults,nofail 0 2

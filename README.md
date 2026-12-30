@@ -42,7 +42,7 @@ Based on guidance from a professor, the focus areas are:
 **Planned**
 - [ ] Jellyfin (media server)
 - [ ] Navidrome (music streaming)
-- [ ] AMP (Game server hosting)
+- [ ] Docker (Game server hosting)
 - [ ] Fireshare (game clip hosting)
 - [ ] Clustering
 

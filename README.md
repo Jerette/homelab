@@ -30,7 +30,8 @@ Based on guidance from a professor, the focus areas are:
 **Completed**
 - [x] Proxmox VE on the tower
 - [x] Two self-hosted LLMs with Open WebUI
-- [x] Immich 
+- [x] Immich
+ 
 **In progress**
 - [ ] Active Directory domain controller (Windows Server)
 - [ ] LDAP (OpenLDAP, compared against AD)

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Homelab
 
 A self-hosted lab for practicing cloud computing, identity management, and
@@ -15,7 +14,7 @@ Based on guidance from a professor, the focus areas are:
 - WSL (Windows Subsystem for Linux)
 - Microsoft Azure
 - Amazon Web Services (AWS)
-- Build a functional homelab
+  
 ## Hardware
 
 | Machine | Specs | Role |
@@ -27,10 +26,9 @@ Based on guidance from a professor, the focus areas are:
 
 ## Status
 
-**Completed**
+**Running**
 - [x] Proxmox VE on the tower
 - [x] Two self-hosted LLMs with Open WebUI
-- [x] Immich
  
 **In progress**
 - [ ] Active Directory domain controller (Windows Server)
@@ -39,27 +37,33 @@ Based on guidance from a professor, the focus areas are:
 - [ ] WSL
 - [ ] Azure (Entra ID hybrid identity)
 - [ ] AWS (IAM, EC2, S3)
+- [x] Immich (Working on backups and confirming tailscale reverse proxy works)
 
 **Planned**
 - [ ] Jellyfin (media server)
 - [ ] Navidrome (music streaming)
-- [ ] AMP (Game server hosting)
+- [ ] Docker (Game server hosting)
 - [ ] Fireshare (game clip hosting)
+- [ ] Clustering
+
 ## Architecture
 
 A private NAT network (`vmbr1`) inside Proxmox holds all lab VMs, so they work
 the same regardless of which physical network the host is plugged into.
-
-(Add a diagram to `diagrams/` and link it here.)
 
 ## Documentation
 
 - [Roadmap](docs/00-roadmap.md)
 - [Proxmox setup](docs/01-proxmox-setup.md)
 - [Immich Setup](docs/03-immich.md)
+  
 ## Lessons learned
+Immich takes longer than expected to initialize after uploading mass files.
+Moving ISOs to a large drive but run on the ssd
+Reverse Proxy (Tailscale)
 
-Workaround for campus/dorm wifi 
-=======
-# homelab
+## Diagrams
+vmbr0 → Proxmox host → vmbr1 → VMs
 
+## Security
+Tailscale only, no open ports, (Unable to open ports due to dorm wifi but security aswell)

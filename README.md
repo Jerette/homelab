@@ -15,7 +15,7 @@ Based on guidance from a professor, the focus areas are:
 - WSL (Windows Subsystem for Linux)
 - Microsoft Azure
 - Amazon Web Services (AWS)
-
+- Build a functional homelab
 ## Hardware
 
 | Machine | Specs | Role |
@@ -27,10 +27,10 @@ Based on guidance from a professor, the focus areas are:
 
 ## Status
 
-**Working**
+**Completed**
 - [x] Proxmox VE on the tower
 - [x] Two self-hosted LLMs with Open WebUI
-
+- [x] Immich 
 **In progress**
 - [ ] Active Directory domain controller (Windows Server)
 - [ ] LDAP (OpenLDAP, compared against AD)
@@ -41,7 +41,6 @@ Based on guidance from a professor, the focus areas are:
 
 **Planned**
 - [ ] Jellyfin (media server)
-- [x] Immich (photo backup)
 - [ ] Navidrome (music streaming)
 - [ ] AMP (Game server hosting)
 - [ ] Fireshare (game clip hosting)
@@ -56,12 +55,10 @@ the same regardless of which physical network the host is plugged into.
 
 - [Roadmap](docs/00-roadmap.md)
 - [Proxmox setup](docs/01-proxmox-setup.md)
-
+- [Immich Setup](docs/03-immich.md)
 ## Lessons learned
 
 Workaround for campus/dorm wifi 
 =======
 # homelab
 
-WE DO THINGS
->>>>>>> 9572bc5c3020ea01ba57df1e7191afcf24461391

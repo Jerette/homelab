@@ -44,6 +44,7 @@ Based on guidance from a professor, the focus areas are:
 - [ ] Navidrome (music streaming)
 - [ ] AMP (Game server hosting)
 - [ ] Fireshare (game clip hosting)
+- [ ] Clustering
 
 ## Architecture
 
@@ -59,3 +60,10 @@ the same regardless of which physical network the host is plugged into.
 ## Lessons learned
 Immich takes longer than expected to initialize after uploading mass files.
 Moving ISOs to a large drive but run on the ssd
+Reverse Proxy (Tailscale)
+
+## Diagrams
+vmbr0 → Proxmox host → vmbr1 → VMs
+
+## Security
+Tailscale only, no open ports, (Unable to open ports due to dorm wifi but security aswell)
